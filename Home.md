@@ -28,15 +28,10 @@
 * Optimized user experience with a responsive, interactive UI.
 [Project Repository](https://github.com/CSC4790-Fall2025-Org/section-002-slices)
 
-Custom Pong Game
+### Custom Pong Game
 
-Technologies: Python (Turtle), HTML/JavaScript (Brython)
+**Technologies**: Python (Turtle), HTML/JavaScript (Brython)
 
-Built a classic Pong game playable in both Python console and browser, showcasing cross-platform development skills.
-
-Implemented ball/paddle physics, collision detection, scoring, and pause/restart mechanics.
-
-Demonstrated proficiency in interactive UI, real-time game mechanics, and multiple programming environments.
-
-[View Project Repository](https://github.com/tinge5/tinge5/wiki/_new#)
- (replace with link to your repo if available)
+* Built a classic Pong game playable in both Python console and browser, showcasing cross-platform development skills.
+* Implemented ball/paddle physics, collision detection, scoring, and pause/restart mechanics.
+* Demonstrated proficiency in interactive UI, real-time game mechanics, and multiple programming environments.
